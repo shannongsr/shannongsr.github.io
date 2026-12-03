@@ -83,6 +83,7 @@ Research Projects
 ======
 * Mesophase dynamic analysis system for coal pyrolysis, core member, Shanxi Institute of Coal Chemistry, 2025-2026; total funding: CNY 1.34 million
 * High-quality innovation platform for smart energy systems and green chemical engineering, core member, Suzhou, 2022-2024; total funding: CNY 2 million
+* Smart tire temperature and pressure monitoring system, Hai'an Group; embedded sensing prototype integrating TMP117 temperature and MS5837-02 pressure acquisition
 
 Activities
 ======
