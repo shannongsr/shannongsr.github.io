@@ -65,6 +65,7 @@ Authorized Chinese Invention Patents
 
 Awards and Scholarships
 ======
+* Best Paper Award, IPOR 2026, Kuala Lumpur, Malaysia, Nov. 2026
 * Best Paper Award, CEAM 2024, Busan, Korea, Nov. 2024
 * National Scholarship, Ministry of Education of the People's Republic of China, Oct. 2022
 * First-Class Comprehensive Scholarship, Fuzhou University, awarded in the first and second semesters of 2022 and the first semester of 2023
