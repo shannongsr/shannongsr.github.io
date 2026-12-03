@@ -93,6 +93,8 @@ Activities
 ======
 * Reviewer, *Fuel*
 * Reviewer, *eTransportation*
+* Reviewer, *Expert Systems with Applications*
+* Reviewer, *Measurement*
 * Reviewer, *Computers and Electronics in Agriculture*
 * Reviewer, *Solar Energy*
 * Reviewer, *Journal of Systems Architecture*
