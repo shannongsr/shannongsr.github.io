@@ -53,6 +53,10 @@ Manuscripts Under Review
 * First author. Uncertainty-Guided Counterfactual Sensor Selection and Safety-Gated Recognition for Autonomous Sensing Agents in IoT Systems, *IEEE Internet of Things Journal* (under review)
 * First author. Optimization of Catalytic Hydrogen Combustion Reactors under Predictive Uncertainty: A Net-Energy Assessment for Renewable Heat Supply, *Renewable Energy* (with editor)
 * First author. Linking Wind Power Forecast Uncertainty to Cost-Sensitive Decisions: A Market-Oriented Evaluation under Price-Weighted Asymmetric Loss, *Renewable Energy* (under review)
+* First author. A Lightweight Network Fusing Wavelet Representations and Sensor Graphs for Cold Chain Operational Event Recognition, *Applied Soft Computing Journal* (under review)
+* Co-author. Trustworthy Split Learning for Internet of Things in the 6G Era: Visions, Challenges and Opportunities, *IEEE Internet of Things Magazine* (under review)
+* Co-author. HARC-SFL: Hardware-Aware Runtime Reliability Control for Split Federated Learning on Heterogeneous AI Accelerators, *IEEE Journal on Emerging and Selected Topics in Circuits and Systems* (under review)
+* Co-author. FedLoRA-Split: Causal Intervention-Aware Personalized Low-Rank Adaptation of LLMs via Federated Split Learning in IoT, *IEEE Internet of Things Journal* (under review)
 
 Authorized Chinese Invention Patents
 ======
